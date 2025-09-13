@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskMade - Academic Solutions</title>
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif;}
+    body {background: #f5f9ff; color: #333; line-height: 1.6;}
+    
+    header {
+      background: linear-gradient(135deg, #0077b6, #00b4d8);
+      color: white;
+      padding: 40px 10%;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header h1 {
+      font-size: 2.8rem; 
+      margin-bottom: 10px;
+      display: flex; 
+      align-items: center; 
+      justify-content: center; 
+      gap: 12px;
+      background: linear-gradient(90deg, #fff, #caf0f8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    header h1 i {color: #ffeb3b;}
+    header p {font-size: 1.2rem;}
+    nav {margin-top: 20px;}
+    nav a {
+      color: white; margin: 0 15px; text-decoration: none; font-weight: bold; 
+      transition: color 0.3s;
+    }
+    nav a:hover {color: #90e0ef;}
+    
+    section {padding: 60px 10%;}
+    h2 {text-align: center; margin-bottom: 40px; font-size: 2rem; color: #023e8a;}
+    
+    /* Services */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: white; border-radius: 15px; padding: 25px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1); text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+    }
+    .card i {
+      font-size: 2.5rem; margin-bottom: 15px; color: #0077b6;
+    }
+    .card h3 {margin-bottom: 10px; color: #0077b6;}
+    .card p {margin-bottom: 15px; font-size: 0.95rem;}
+    .card button {
+      background: #0077b6; color: white; padding: 10px 20px;
+      border: none; border-radius: 5px; cursor: pointer; font-weight: bold;
+    }
+    .card button:hover {background: #023e8a;}
+    
+    /* Form */
+    .form-container {
+      background: white; border-radius: 15px; padding: 35px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1); max-width: 650px; margin: auto;
+    }
+    .form-container h2 {margin-bottom: 20px;}
+    .form-container label {display: block; margin-top: 15px; font-weight: bold;}
+    .form-container input, .form-container select, .form-container textarea {
+      width: 100%; padding: 12px; margin-top: 5px;
+      border: 1px solid #ccc; border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    .form-container button {
+      background: #0077b6; color: white; padding: 12px;
+      border: none; border-radius: 8px; margin-top: 20px;
+      cursor: pointer; font-size: 1rem; font-weight: bold; width: 100%;
+    }
+    .form-container button:hover {background: #023e8a;}
+    
+    footer {
+      background: #023e8a; color: white; text-align: center; padding: 25px; margin-top: 40px;
+    }
+    footer a {color: #90e0ef; text-decoration: none;}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1><i class="fas fa-book-open"></i> TaskMade</h1>
+    <p>Smart Solutions for Assignments, Projects & Presentations</p>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#request">Request</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <i class="fas fa-book"></i>
+        <h3>Assignments</h3>
+        <p>Well-structured and plagiarism-free academic assignments tailored to your needs.</p>
+        <button>Request Now</button>
+      </div>
+      <div class="card">
+        <i class="fas fa-project-diagram"></i>
+        <h3>Projects</h3>
+        <p>Comprehensive solutions and reports for academic and professional projects.</p>
+        <button>Request Now</button>
+      </div>
+      <div class="card">
+        <i class="fas fa-chalkboard-teacher"></i>
+        <h3>Presentations</h3>
+        <p>Eye-catching, professional slides designed to impress your audience.</p>
+        <button>Request Now</button>
+      </div>
+      <div class="card">
+        <i class="fas fa-file-alt"></i>
+        <h3>Research Papers</h3>
+        <p>High-quality research with accurate references and deep analysis.</p>
+        <button>Request Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="request">
+    <div class="form-container">
+      <h2>Submit Your Request</h2>
+      <form action="mailto:taskmade22@outlook.com" method="post" enctype="text/plain">
+        <label>Name:</label>
+        <input type="text" name="name" required>
+        
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        
+        <label>Service Type:</label>
+        <select name="service" required>
+          <option value="">-- Select Service --</option>
+          <option>Assignment</option>
+          <option>Project</option>
+          <option>Presentation</option>
+          <option>Research Paper</option>
+        </select>
+        
+        <label>Topic / Title:</label>
+        <input type="text" name="topic" required>
+        
+        <label>Details:</label>
+        <textarea name="details" rows="5" required></textarea>
+        
+        <button type="submit">Send Request</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center; font-size: 1.1rem;">
+      Email: <a href="mailto:taskmade22@outlook.com">taskmade22@outlook.com</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TaskMade. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
